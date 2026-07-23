@@ -48,7 +48,7 @@ You can follow same procedure in the official  AWS document [Getting started wit
    eksctl create cluster \
   --name naveen \
   --region ap-south-1 \
-  --node-type t2.small \
+  --node-type t3.small \
   --nodes 2
 
  ```sh
